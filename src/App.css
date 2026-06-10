@@ -1,0 +1,496 @@
+*{
+font-family: 'Radio Canada', sans-serif;
+}
+
+body {
+    margin: 0;
+    background-color: #B1B1AF;
+  }
+  
+  /* //////////// */
+  /* NAVBAR */
+  /* //////////// */
+  
+  .navbar {
+    display: flex;
+    align-items: center;
+  
+    height: 120px;
+    padding: 0 2rem;
+  
+    background-color: #B1B1AF;
+  }
+  
+  /* LOGO LINKS */
+  .navbar-logo {
+    display: flex;
+    align-items: center;
+  }
+  
+  /* GROEP RECHTS (CONTACT + ACCOUNT) */
+  .navbar-section {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+  
+    margin-left: auto;
+  }
+  
+  /* NAV LINKS */
+  .navbar-links {
+    display: flex;
+    list-style: none;
+  
+    margin: 0;
+    padding: 0;
+  }
+  
+  .navbar-links a {
+    text-decoration: none;
+  
+    color: #333;
+  
+    font-weight: 500;
+    font-style: oblique;
+  
+    font-size: 1.7rem;
+  
+    transition: 0.3s;
+  }
+  
+  .navbar-links a:hover {
+    color: #f2f2f2;
+  }
+  
+  /* DROPDOWN */
+  .dropdown {
+    position: relative;
+  }
+  
+  .dropdown-btn {
+    background: none;
+    border: none;
+  
+    cursor: pointer;
+  
+    font-style: oblique;
+    font-weight: 500;
+    font-size: 1.7rem;
+  
+    color: #333;
+  
+    transition: 0.3s;
+  }
+  
+  .dropdown-btn:hover {
+    color: #f2f2f2;
+  }
+  
+  .dropdown-menu {
+    position: absolute;
+    top: 2.5rem;
+    right: 0;
+  
+    background: white;
+    border-radius: 8px;
+  
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+  
+    display: flex;
+    flex-direction: column;
+  
+    min-width: 150px;
+    overflow: hidden;
+  }
+  
+  .dropdown-menu a {
+    padding: 0.8rem 1rem;
+    text-decoration: none;
+  
+    color: #333;
+  
+    transition: 0.2s;
+  }
+  
+  .dropdown-menu a:hover {
+    background-color: #f2f2f2;
+  }
+  
+  /* LOGO */
+  .logo {
+    height: 120px;
+    transition: 0.5s;
+  }
+  
+  .logo:hover {
+    transform: scale(1.05);
+  }
+  
+  /* //////////// */
+  /* HOMEPAGE */
+  /* //////////// */
+  
+  .filters {
+    display: flex;
+    gap: 12px;
+    margin: 20px 0;
+    flex-wrap: wrap;
+  }
+  
+  .search-bar,
+  .price-filter {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+  }
+  
+  .search-bar {
+    width: 400px;
+    max-width: 90%;
+  
+    padding: 12px 16px;
+  
+    border: none;
+    border-radius: 10px;
+  
+    font-size: 1rem;
+  
+    margin: 0;
+  }
+  
+  /* CARDS */
+  .cards-container {
+    max-width: 1100px;
+    margin: 50px auto;
+  
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+  }
+  
+  .card {
+    background-color: #6A6062;
+    border-radius: 15px;
+    overflow: hidden;
+  
+    min-height: 200px;
+  
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  
+    transition: 0.3s;
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .card-content {
+    padding: 20px;
+    color: white;
+  }
+  
+  .card-content h2 {
+    margin: 0;
+    margin-bottom: 10px;
+    font-size: 1.5rem;
+  }
+  
+  .card-content h3 {
+    margin: 0;
+    font-weight: 400;
+    font-size: 1.1rem;
+  }
+  
+  .card-button {
+    width: 100%;
+    padding: 15px;
+  
+    border: none;
+  
+    background-color: #AD9274;
+    color: white;
+  
+    font-size: 1.1rem;
+    cursor: pointer;
+  }
+  
+  .card-button:hover {
+    opacity: 0.9;
+  }
+  
+  /* HOMEPAGE TEKST */
+  .homeh1 {
+    font-style: oblique;
+    text-align: center;
+  
+    font-size: 2.5rem;
+    color: #333;
+  
+    margin-top: 50px;
+  }
+  
+  .homep {
+    font-style: oblique;
+    text-align: center;
+  
+    font-size: 1.4rem;
+    color: #555;
+  
+    max-width: 600px;
+    margin: 20px auto;
+  }
+
+    /* //////////// */
+
+    .zaal-detail {
+        padding: 40px;
+        max-width: 1400px;
+        margin: auto;
+      }
+      
+      .gallery {
+        display: flex;
+        gap: 30px;
+        margin-bottom: 40px;
+      }
+      
+      .gallery img {
+        width: 33%;
+        height: 250px;
+        object-fit: cover;
+        border-radius: 12px;
+      }
+      
+      .zaal-content {
+        display: flex;
+        justify-content: space-between;
+        gap: 50px;
+      }
+      
+      .info {
+        flex: 1;
+      }
+      
+      .info h1 {
+        margin-bottom: 25px;
+      }
+      
+      .info ul {
+        margin-top: 20px;
+      }
+      
+      .info li {
+        margin-bottom: 10px;
+      }
+      
+      .reservation-card {
+        width: 300px;
+        background: white;
+        padding: 25px;
+        border-radius: 12px;
+        box-shadow: 0 0 15px rgba(0,0,0,.1);
+        height: fit-content;
+      }
+      
+      .reservation-card button {
+        width: 100%;
+        padding: 14px;
+        border: none;
+        border-radius: 999px;
+        background: #b09172;
+        color: white;
+        cursor: not-allowed;
+        margin-top: 20px;
+      }
+
+    /* PRODUCT PAGE */
+
+      /* //////////// */
+  /* CONTACT */
+  /* //////////// */
+
+  .contact{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #B1B1AF;
+  }
+
+  form {
+    display: flex;
+    flex-direction: column;
+    max-width: 600px;
+    width: 100%;
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    color: #333;
+  }
+
+  form h2 {
+    font-size: 30px;
+    text-align: center;
+
+  }
+
+  form .input-box {
+display: flex;  
+flex-direction: column;
+padding: 20px;
+}
+
+
+  .input-box .field {
+   
+    height: 50px;
+    background: transparent;
+    border: 2px solid #ddd;
+    outline: none;
+    border-radius: 9px;
+    padding: 15px;
+    font-size: 16px;
+    color: #333;
+    margin-top: 8px;
+  }
+
+  .input-box .field.mess {
+     height: 200px;
+     resize: none;
+  }
+
+  form button {
+    width: 100%;
+    height: 55px;
+    background: #AD9274;
+    border: none;
+    border-radius: 6px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    cursor: pointer;
+    color: #ffff;
+    font-weight: 500;
+    margin-top: 25px;
+    transition: 1s;
+  }
+
+  form button:hover{
+    background: #cac7dc;
+    transition: 1s;
+  }
+
+
+    /* //////////// */
+  /* CONTACT */
+  /* //////////// */
+
+   /* //////////// */
+  /* LOGIN */
+  /* //////////// */
+
+  .pageWrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 90vh;
+  background-color: #d6d3cc;
+  font-family: 'Georgia', serif;
+}
+
+.content {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 80px;
+}
+
+.formSection {
+  flex: 1;
+  max-width: 420px;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 400;
+  color: #2c2c2c;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  font-size: 0.95rem;
+  color: #5a5a5a;
+  margin-bottom: 36px;
+}
+
+.label {
+  display: block;
+  font-size: 0.875rem;
+  color: #2c2c2c;
+  margin-bottom: 6px;
+}
+
+.input {
+  width: 100%;
+  padding: 12px 16px;
+  border: none;
+  border-radius: 20px;
+  background-color: #c8c4bc;
+  font-size: 0.9rem;
+  color: #2c2c2c;
+  outline: none;
+  margin-bottom: 20px;
+  box-sizing: border-box;
+}
+
+.input:focus {
+  background-color: #bfbbB3;
+}
+
+.submitButton {
+  padding: 12px 32px;
+  background-color: #b5844a;
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: 1s;
+}
+
+.submitButton:hover {
+  transition: 1s;
+  background-color: #a0733e;
+}
+
+.imageSection {
+  flex: 1;
+  max-width: 500px;
+  aspect-ratio: 1 / 1;
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: #b8b3ab;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.imagePlaceholder {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #c9c4bc 0%, #a8a49c 100%);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 32px;
+}
+
+.imageBrand {
+  object-fit: cover;
+}
+
+   /* //////////// */
+  /* LOGIN */
+  /* //////////// */
